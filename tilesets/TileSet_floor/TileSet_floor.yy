@@ -1,0 +1,46 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"TileSet_floor",
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"autotile_1","closed_edge":false,"name":"autotile_1","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[257,233,231,232,133,184,0,208,131,0,180,206,132,158,156,182,],},
+  ],
+  "macroPageTiles":{
+    "SerialiseHeight":13,
+    "SerialiseWidth":17,
+    "TileCompressedData":[
+      -28,0,5,252,253,251,253,252,-12,0,5,253,251,252,251,253,-4,0,3,306,307,307,-5,0,5,251,252,253,252,251,
+      -5,0,-2,357,-5,0,5,253,251,252,251,253,-5,0,-2,357,-5,0,5,252,253,251,253,252,-40,0,5,305,306,307,308,
+      309,-12,0,5,330,331,332,333,334,-12,0,5,355,356,357,358,359,-12,0,5,380,381,382,383,384,-12,0,5,405,
+      406,407,408,409,-7,0,
+    ],
+    "TileDataFormat":1,
+  },
+  "name":"TileSet_floor",
+  "out_columns":25,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"ts_floors",
+    "path":"folders/Tile Sets/ts_floors.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"spr_floors_Tiles",
+    "path":"sprites/spr_floors_Tiles/spr_floors_Tiles.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":650,
+}
